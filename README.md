@@ -13,3 +13,6 @@ GitHub Pages cannot execute backend code. Email submission therefore displays an
 `node verify.mjs` verifies application routes and backend rejection paths after building. Live email and WhatsApp delivery cannot be verified until real details are configured. Privacy retention/contact information and repair terms must be confirmed before accepting customer enquiries.
 
 Photos: Unsplash illustrative automotive photography. Icons: Lucide. Fonts: Google Fonts Barlow Condensed and DM Sans.
+
+## Detailing and protection
+The overview is at /services/detailing-and-protection. Service content and card data live in care-services.tsx. Add a project category using vinyl-wrapping, paint-protection-film, ceramic-coating, detailing or car-covers to populate its filtered gallery. No Topclass-specific cover construction claims are attributed to KAY. Guarantee periods and installation schedules await business confirmation.

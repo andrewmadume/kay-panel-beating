@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import worker from './dist/server/index.js';
-for(const path of ['/','/about','/services','/gallery','/our-work','/quote','/contact','/privacy','/terms','/robots.txt','/sitemap.xml']){const r=await worker.fetch(new Request('https://example.com'+path),{});assert.equal(r.status,200,path)}
+for(const path of ["/services/detailing-and-protection","/services/vinyl-wrapping","/services/paint-protection-film","/services/ceramic-coating","/services/detailing","/services/car-covers",'/','/about','/services','/gallery','/our-work','/quote','/contact','/privacy','/terms','/robots.txt','/sitemap.xml']){const r=await worker.fetch(new Request('https://example.com'+path),{});assert.equal(r.status,200,path)}
 assert.equal((await worker.fetch(new Request('https://example.com/nope'),{})).status,404);
 const post=(origin='https://example.com')=>new Request('https://example.com/api/enquiry',{method:'POST',headers:{origin},body:new FormData()});
 assert.equal((await worker.fetch(post(),{})).status,503);

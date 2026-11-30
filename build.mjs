@@ -9,10 +9,10 @@ const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
 await fs.writeFile('dist/server/index.js',`const HTML=${JSON.stringify(html)};\n`+await fs.readFile('server.js','utf8'));
 await fs.mkdir('dist/public',{recursive:true});
 await fs.writeFile('dist/public/index.html',html);
-for(const p of ['about','services','gallery','our-work','quote','contact','privacy','terms']){await fs.mkdir(`dist/public/${p}`,{recursive:true});await fs.writeFile(`dist/public/${p}/index.html`,html);}
+for(const p of ["services/detailing-and-protection","services/vinyl-wrapping","services/paint-protection-film","services/ceramic-coating","services/detailing","services/car-covers",'about','services','gallery','our-work','quote','contact','privacy','terms']){await fs.mkdir(`dist/public/${p}`,{recursive:true});await fs.writeFile(`dist/public/${p}/index.html`,html);}
 await fs.writeFile('dist/public/.nojekyll','');
 await fs.writeFile('dist/public/robots.txt','User-agent: *\nAllow: /\nSitemap: https://andrewmadume.github.io/kay-panel-beating/sitemap.xml');
-await fs.writeFile('dist/public/sitemap.xml',`<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['','about','services','gallery','our-work','quote','contact'].map(p=>`<url><loc>https://andrewmadume.github.io/kay-panel-beating/${p}</loc></url>`).join('')}</urlset>`);
+await fs.writeFile('dist/public/sitemap.xml',`<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['',"services/detailing-and-protection","services/vinyl-wrapping","services/paint-protection-film","services/ceramic-coating","services/detailing","services/car-covers",'about','services','gallery','our-work','quote','contact'].map(p=>`<url><loc>https://andrewmadume.github.io/kay-panel-beating/${p}</loc></url>`).join('')}</urlset>`);
 console.log('Production Worker built successfully');
 
 
